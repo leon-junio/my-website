@@ -1,5 +1,5 @@
-export const latestVersion = "5.1.2";
-export const latestReleaseDate = "30/11/2026";
+export const latestVersion = "5.1.3";
+export const latestReleaseDate = "01/12/2026";
 export const betaVersion = "5.0.6";
 export const betaReleaseDate = "15/10/2026";
 
